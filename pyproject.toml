@@ -1,0 +1,9 @@
+[project]
+name = "sqlglot-ast-mysql-learning"
+version = "0.1.0"
+description = "sqlglot-ast-mysql-learning"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "sqlglot>=27.10.0",
+]
